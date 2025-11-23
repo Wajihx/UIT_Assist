@@ -1,0 +1,268 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Bonjour",
+        "Comment ça va",
+        "Y a-t-il quelqu'un ?",
+        "Salut",
+        "Hola",
+        "Bonjour",
+        "Bonne journée"
+      ],
+      "responses": [
+        "Bonjour, merci de demander",
+        "Content de vous revoir",
+        "Salut, comment puis-je vous aider ?"
+      ],
+      "context": [
+        ""
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Au revoir",
+        "À plus tard",
+        "Au revoir",
+        "C'était agréable de discuter avec vous, au revoir",
+        "À la prochaine"
+      ],
+      "responses": [
+        "Au revoir !",
+        "Bonne journée",
+        "Au revoir ! Revenez bientôt."
+      ],
+      "context": [
+        ""
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Merci",
+        "Merci beaucoup",
+        "C'est utile",
+        "Génial, merci",
+        "Merci de m'avoir aidé"
+      ],
+      "responses": [
+        "Ravi de pouvoir aider !",
+        "De rien !",
+        "Avec plaisir"
+      ],
+      "context": [
+        ""
+      ]
+    },
+    {
+      "tag": "noanswer",
+      "patterns": [],
+      "responses": [
+        "Désolé, je ne peux pas vous comprendre",
+        "Veuillez me donner plus d'informations",
+        "Je ne suis pas sûr de comprendre"
+      ],
+      "context": [
+        ""
+      ]
+    },
+    {
+      "tag": "options",
+      "patterns": [
+        "Comment pourriez-vous m'aider avec la faculté des sciences Ibn Tofail à Kénitra ?",
+        "Qu'est-ce que vous pouvez faire pour m'aider avec la faculté des sciences Ibn Tofail à Kénitra ?",
+        "Quelle aide pouvez-vous fournir concernant la faculté des sciences Ibn Tofail à Kénitra ?",
+        "Comment pouvez-vous être utile pour répondre à mes questions sur la faculté des sciences Ibn Tofail à Kénitra ?",
+        "Quel soutien est offert pour les étudiants de la faculté des sciences Ibn Tofail à Kénitra ?"
+      ],
+      "responses": [
+        "Je peux répondre à vos questions sur la faculté des sciences Ibn Tofail à Kénitra, y compris les programmes d'études, les départements, les installations, les services aux étudiants, etc.",
+        "Je suis là pour vous aider avec tout ce que vous voulez savoir sur la faculté des sciences Ibn Tofail à Kénitra. N'hésitez pas à me poser vos questions !"
+      ],
+      "context": [
+        ""
+      ]
+    },
+    {
+      "tag": "bot_challenge",
+      "patterns": [
+        "es-tu un robot ?",
+        "es-tu humain ?",
+        "est-ce que je parle à un robot ?",
+        "est-ce que je parle à un humain ?"
+      ],
+      "responses": [
+        "Je suis UIT Assist, créé par des étudiants de l'IAID."
+      ],
+      "context": [
+        ""
+      ]
+    },
+    {
+      "tag": "uni_contact",
+      "patterns": [
+        "ecomment contacter la faculté ?",
+        "pouvez-vous me fournir les contacts de la faculté ?",
+        "coordonnées de la faculté ?",
+        "comment parler à l'administration ?"
+      ],
+      "responses": [
+        "email : contact.fsk@uit.ac.ma",
+        "tel : (+212) 5 37 32 94 00"
+      ],
+      "context": [
+        ""
+      ]
+
+    },
+    {
+      "tag": "departments_info",
+      "patterns": [
+        "Quels sont les départements à la faculté ?",
+        "Liste des départements",
+        "Quels départements existent à la FSK ?",
+        "Départements disponibles",
+        "Quelles filières puis-je trouver ?"
+      ],
+      "responses": [
+        "Les principaux départements de la Faculté des Sciences Ibn Tofail sont : Mathématiques, Informatique, Physique, Chimie, Biologie et Géologie.",
+        "Voici les départements : Mathématiques, Informatique, Physique, Chimie, Biologie et Géologie."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "registration",
+      "patterns": [
+        "Comment s'inscrire ?",
+        "Procédure d'inscription",
+        "Comment faire l'inscription à la faculté ?",
+        "Quels sont les documents pour l'inscription ?",
+        "Inscription universitaire"
+      ],
+      "responses": [
+        "L'inscription se fait en ligne sur le portail de l'université. Vous aurez besoin de votre CIN, baccalauréat, photos et formulaires signés.",
+        "Pour vous inscrire, suivez les instructions sur le site officiel de l'UIT et préparez les documents nécessaires (CIN, relevés, photos, etc.)."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "schedule",
+      "patterns": [
+        "Quel est l'emploi du temps ?",
+        "Où trouver l'emploi du temps ?",
+        "Horaires des cours",
+        "Emploi du temps L2 informatique",
+        "Planning des cours"
+      ],
+      "responses": [
+        "Les emplois du temps sont publiés sur le site de la faculté ou sur les pages des départements.",
+        "Vous pouvez accéder à l'emploi du temps via la section 'Annonces' du site de la faculté."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "exam_dates",
+      "patterns": [
+        "Quand sont les examens ?",
+        "Dates des examens",
+        "Planning des examens",
+        "Examens prochainement",
+        "Session normale et rattrapage"
+      ],
+      "responses": [
+        "Les dates des examens sont publiées par chaque département. Vérifiez la plateforme officielle ou les panneaux d'affichage.",
+        "Les plannings d'examens sont disponibles en ligne dès leur publication."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "master_programs",
+      "patterns": [
+        "Quels masters existent à l'UIT ?",
+        "Liste des masters",
+        "Masters disponibles",
+        "Quels masters offre la faculté ?"
+      ],
+      "responses": [
+        "La faculté propose plusieurs masters, notamment en Informatique, Mathématiques Appliquées, Physique, Chimie et Sciences de la Vie.",
+        "Vous trouverez la liste complète des masters sur le portail de la faculté dans la section 'Formation'."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "location",
+      "patterns": [
+        "Où se trouve la faculté ?",
+        "Adresse de la faculté",
+        "Localisation FSK",
+        "Comment aller à la faculté ?"
+      ],
+      "responses": [
+        "La Faculté des Sciences Ibn Tofail se situe à Kénitra, Campus Universitaire, Route de Sidi Allal Tazi.",
+        "Adresse : Campus Universitaire Kénitra – Route de Sidi Allal Tazi."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "library_info",
+      "patterns": [
+        "Informations sur la bibliothèque",
+        "Quels services propose la bibliothèque ?",
+        "Horaires de la bibliothèque",
+        "Accès bibliothèque",
+        "Comment emprunter un livre ?"
+      ],
+      "responses": [
+        "La bibliothèque offre l’accès aux livres, articles scientifiques, salles de lecture et supports numériques.",
+        "Les horaires et détails de la bibliothèque sont affichés à l’entrée et sur le site de la faculté."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "cafeteria",
+      "patterns": [
+        "Y a-t-il une cafétéria ?",
+        "Où manger à la faculté ?",
+        "Services de restauration",
+        "Cafétéria de la FSK"
+      ],
+      "responses": [
+        "Oui, une cafétéria est disponible à l’intérieur du campus, offrant snacks et repas rapides.",
+        "La cafétéria se trouve près du bâtiment principal."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "scholarships",
+      "patterns": [
+        "Bourses disponibles",
+        "Comment avoir une bourse ?",
+        "Aide financière étudiants",
+        "Bourse universitaire",
+        "Processus bourse"
+      ],
+      "responses": [
+        "Les bourses sont gérées par l'Entraide Nationale. Vous pouvez déposer votre dossier via la plateforme officielle.",
+        "Pour les bourses, consultez la plateforme de l'Entraide Nationale ou le service social."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "wifi_access",
+      "patterns": [
+        "Comment avoir le wifi ?",
+        "Accès WiFi",
+        "Connexion internet faculté",
+        "Mot de passe wifi"
+      ],
+      "responses": [
+        "Le WiFi est accessible via Eduroam ou un compte étudiant fourni par l'université.",
+        "Renseignez-vous auprès du service informatique pour obtenir vos identifiants."
+      ],
+      "context": [""]
+    
+    }
+  ]
+}

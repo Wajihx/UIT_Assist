@@ -1,0 +1,11 @@
+flask
+nltk
+numpy
+tensorflow
+keras
+scikit-learn
+pandas
+gunicorn
+
+
+
